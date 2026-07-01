@@ -34,7 +34,7 @@
 ## 🛠 Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,c,python,html,css,js,bootstrap,git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=cpp,c,python,html,css,js,bootstrap,,tailwindcss,git,github,vscode"/>
 </p>
 
 ---
