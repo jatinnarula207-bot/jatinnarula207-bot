@@ -59,9 +59,25 @@ Optimized C++ solutions for DSA problems with clean explanations.
 
 ## 📜 Certifications
 
-- Microsoft AI Learning
-- LinkedIn Learning AI
-- Campus Crew Certificate
+<p align="center">
+
+<a href="#">
+<img src="https://img.shields.io/badge/AWS-Introduction_to_Containers-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+</a>
+
+<a href="#">
+<img src="https://img.shields.io/badge/Cisco-JavaScript_Essentials_1-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
+</a>
+
+<a href="#">
+<img src="https://img.shields.io/badge/Infosys_&_Springboard-Introduction_to_Cloud_Computing-007CC3?style=for-the-badge"/>
+</a>
+
+<a href="#">
+<img src="https://img.shields.io/badge/CipherSchools-C_Programming-6A1B9A?style=for-the-badge"/>
+</a>
+
+</p>
 
 ---
 
