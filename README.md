@@ -42,9 +42,9 @@
 ## 📂 Featured Projects
 
 <details>
-<summary><b>🌸 Flower Shop Website</b></summary>
+<summary><b>🛕 Indian Gods Website</b></summary>
 
-Responsive website built using HTML, CSS and Bootstrap with a clean UI.
+A responsive website showcasing information about Indian Gods with a clean UI, structured content, and an engaging user experience.
 
 </details>
 
@@ -52,6 +52,13 @@ Responsive website built using HTML, CSS and Bootstrap with a clean UI.
 <summary><b>📚 LeetCode Solutions</b></summary>
 
 Optimized C++ solutions for DSA problems with clean explanations.
+
+</details>
+
+<details>
+<summary><b>🎮 Gaming Website</b></summary>
+
+A modern gaming-themed website featuring responsive layouts, interactive UI components, and visually appealing design.
 
 </details>
 
