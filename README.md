@@ -102,12 +102,6 @@ Optimized C++ solutions for DSA problems with clean explanations.
 
 ---
 
-## 🐍 Contribution Snake
-
-Add the Platane/snk GitHub Action to enable the snake animation.
-
----
-
 ## 📫 Connect
 
 - GitHub: https://github.com/jatinnarula207-bot
